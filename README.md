@@ -12,8 +12,11 @@
 
 **Kexts used:**
 
+AirportItlwm.kext
 AppleALC.kext
 BlueToolFixup.kext
+IntelBluetoothFirmware.kext
+IntelBTPatcher.kext
 Lilu.kext
 LucyRTL8125Ethernet.kext
 NVMeFix.kext
